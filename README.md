@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there, I'm Aseel! 👋 
 
-<!--
-**AseelAlnoor/AseelAlnoor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a passionate and detail-oriented **Data Analyst** with a strong engineering mindset and a solid technical foundation backed by the **Google Data Analytics Professional Certificate**. I specialize in translating raw, complex datasets into clear, actionable business strategies and interactive dashboards.
 
-Here are some ideas to get you started:
+### 🛠️ Technical Stack & Tools
+* **Languages & Scripting:** Python (Pandas, NumPy, Plotly), SQL
+* **Data Visualization & BI:** Power BI, Tableau, Advanced Excel
+* **Core Expertise:** Exploratory Data Analysis (EDA), Data Cleaning, KPI Reporting, AI-Assisted Code Optimization
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Featured Projects
+* **[Cyclistic Bike-Share] (https://github.com/AseelAlnoor/Cyclistic-Bike-Share-Analysis):** An end-to-end Python and Power BI capstone project analyzing large-scale user transit patterns to drive strategic marketing conversions.
+* **[Telecom Customer Churn Analysis](رابط_المشروع_هنا):** A Python and Tableau deep-dive into the IBM Telecom dataset to identify user retention risk factors and track business KPIs.
+
+### 📫 Connect with Me
+* 💼 **LinkedIn:** [linkedin.com/in/aseelalnoor](https://linkedin.com/in/aseelalnoor)
+* 📧 **Email:** alnooraseel34@gmail.com
+
+---
+*"Approaching data with logic, structure, and a focus on solving real-world challenges."*
