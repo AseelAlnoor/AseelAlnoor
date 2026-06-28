@@ -9,7 +9,7 @@ I am a passionate and detail-oriented **Data Analyst** with a strong engineering
 
 ### 🚀 Featured Projects
 * **[Cyclistic Bike-Share] (https://github.com/AseelAlnoor/Cyclistic-Bike-Share-Analysis):** An end-to-end Python and Power BI capstone project analyzing large-scale user transit patterns to drive strategic marketing conversions.
-* **[Telecom Customer Churn Analysis](رابط_المشروع_هنا):** A Python and Tableau deep-dive into the IBM Telecom dataset to identify user retention risk factors and track business KPIs.
+* **[Telecom Customer Churn Analysis](https://github.com/AseelAlnoor/Telecom-Churn-SQL-Analysis):** A Python and Tableau deep-dive into the IBM Telecom dataset to identify user retention risk factors and track business KPIs.
 
 ### 📫 Connect with Me
 * 💼 **LinkedIn:** [linkedin.com/in/aseelalnoor](https://linkedin.com/in/aseelalnoor)
